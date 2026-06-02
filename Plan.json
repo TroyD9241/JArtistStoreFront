@@ -1,0 +1,333 @@
+{
+  "business_overview": {
+    "name": "International Artist Merch Platform",
+    "tagline": "Official North American storefront and fulfillment partner for international musicians.",
+    "mission": "Enable overseas artists to monetize international fanbases through localized storefronts, fulfillment, customer support, and merchandising without requiring artists to build their own foreign infrastructure.",
+    "target_market": {
+      "primary": ["Independent Japanese musicians", "Small label artists"],
+      "secondary": [
+        "VTubers",
+        "Game composers",
+        "Internet musicians",
+        "Anime-adjacent artists"
+      ]
+    },
+    "core_problem": {
+      "artist_side": [
+        "High international shipping costs",
+        "Language barriers",
+        "Lack of local fulfillment",
+        "Complex tax and commerce regulations",
+        "Limited customer support capacity",
+        "Difficulty managing overseas merchandise sales"
+      ],
+      "fan_side": [
+        "Expensive shipping",
+        "Long delivery times",
+        "Customs/import uncertainty",
+        "Limited payment options",
+        "Difficulty accessing official merchandise"
+      ]
+    },
+    "value_proposition": {
+      "artists": "We become your North American merch operation.",
+      "fans": "Official merch with local shipping, local support, and faster delivery. We are transparent about prices and what goes to your artist."
+    }
+  },
+
+  "business_model": {
+    "primary_model": {
+      "type": "Revenue Share",
+      "description": "Platform handles storefront, fulfillment, production, support, and reporting.",
+      "artist_compensation": {
+        "options": [
+          "Percentage of net sales",
+          "Fixed royalty per item sold",
+          "Hybrid royalty model"
+        ]
+      }
+    },
+    "future_models": [
+      "Label partnerships",
+      "Convention merchandising",
+      "Subscription fan clubs",
+      "Regional exclusive licensing",
+      "Premium artist services",
+      "Wholesale distribution"
+    ]
+  },
+
+  "platform_architecture": {
+    "public_site": {
+      "homepage": {
+        "features": [
+          "Featured artists",
+          "New releases",
+          "Popular products",
+          "Artist discovery",
+          "Language selector",
+          "Country selector",
+          "Currency display"
+        ]
+      },
+
+      "artist_storefronts": {
+        "url_structure": "/artist-name",
+        "features": [
+          "Artist banner",
+          "Artist biography",
+          "Social media links",
+          "Embedded music players",
+          "Merchandise catalog",
+          "Tour dates",
+          "News updates",
+          "Fan signup form"
+        ]
+      },
+
+      "product_pages": {
+        "features": [
+          "Multiple product images",
+          "Size charts",
+          "Inventory status",
+          "Estimated shipping",
+          "Tax estimates",
+          "Currency conversion",
+          "Related products"
+        ]
+      },
+
+      "shopping_cart": {
+        "features": [
+          "Real-time tax calculation",
+          "Shipping estimates",
+          "Promo codes",
+          "Multi-currency display",
+          "Duty estimates where applicable"
+        ]
+      },
+
+      "checkout": {
+        "features": [
+          "Guest checkout",
+          "Account checkout",
+          "Address validation",
+          "Tax calculation",
+          "Shipping options",
+          "Fraud prevention"
+        ]
+      }
+    },
+
+    "artist_portal": {
+      "authentication": [
+        "Email/password",
+        "Optional two-factor authentication"
+      ],
+
+      "dashboard": {
+        "metrics": [
+          "Revenue",
+          "Orders",
+          "Units sold",
+          "Geographic distribution",
+          "Best-selling products",
+          "Customer growth",
+          "Conversion rates"
+        ]
+      },
+
+      "royalty_management": {
+        "features": [
+          "Royalty reporting",
+          "Payout history",
+          "Revenue breakdown",
+          "Downloadable statements"
+        ]
+      },
+
+      "product_management": {
+        "features": [
+          "Product approval workflow",
+          "Artwork uploads",
+          "Product review process",
+          "Launch scheduling"
+        ]
+      }
+    },
+
+    "admin_portal": {
+      "features": [
+        "Artist management",
+        "Order management",
+        "Inventory tracking",
+        "Customer support",
+        "Royalty calculations",
+        "Tax reporting",
+        "Shipping management",
+        "Analytics"
+      ]
+    }
+  },
+
+  "internationalization": {
+    "languages": {
+      "phase_1": ["English", "Japanese", "Spanish"],
+      "phase_2": ["Korean", "Simplified Chinese"]
+    },
+
+    "translation_strategy": {
+      "artist_pages": "Artist chooses source language.",
+      "product_descriptions": "Human-reviewed translations.",
+      "system_ui": "Fully localized."
+    },
+
+    "localized_content": [
+      "Terms of service",
+      "Artist agreements",
+      "FAQs",
+      "Support center",
+      "Artist onboarding"
+    ]
+  },
+
+  "payments": {
+    "supported_methods": ["Credit cards", "Apple Pay", "Google Pay", "PayPal"],
+
+    "artist_payouts": [
+      "ACH",
+      "Wire transfer",
+      "International bank transfer",
+      "PayPay?"
+    ],
+
+    "currencies": ["USD", "CAD", "JPY", "MXN"]
+  },
+
+  "tax_and_compliance": {
+    "sales_tax": {
+      "requirements": [
+        "US state sales tax calculations",
+        "Canadian GST/HST support",
+        "VAT handling for Europe when required"
+      ]
+    },
+
+    "artist_tax_documents": [
+      "W-8BEN collection",
+      "International tax forms",
+      "Annual payout summaries"
+    ],
+
+    "compliance": [
+      "Privacy policy",
+      "Cookie consent",
+      "GDPR considerations",
+      "Terms of service",
+      "Merchant compliance"
+    ]
+  },
+
+  "fulfillment": {
+    "phase_1": {
+      "model": "Print-on-demand",
+      "advantages": [
+        "Low startup capital",
+        "No inventory risk",
+        "Fast validation"
+      ]
+    },
+
+    "phase_2": {
+      "model": "Hybrid fulfillment",
+      "includes": [
+        "Local apparel production",
+        "Imported collectibles",
+        "Limited inventory stocking"
+      ]
+    },
+
+    "phase_3": {
+      "model": "Owned inventory",
+      "includes": [
+        "Warehouse partnerships",
+        "Bulk manufacturing",
+        "Convention inventory"
+      ]
+    }
+  },
+
+  "customer_support": {
+    "languages": ["English", "Japanese"],
+
+    "channels": ["Email", "Support tickets", "Knowledge base"],
+
+    "future_channels": ["Live chat", "Discord support"]
+  },
+
+  "legal_requirements": {
+    "artist_agreement": {
+      "must_define": [
+        "Territory rights",
+        "Merchandise rights",
+        "Revenue split",
+        "Payment schedule",
+        "Termination process",
+        "Intellectual property ownership",
+        "Approval process"
+      ]
+    },
+
+    "business_documents": [
+      "Terms of service",
+      "Privacy policy",
+      "Artist contracts",
+      "Licensing agreements"
+    ]
+  },
+
+  "minimum_viable_product": {
+    "goal": "Validate artist adoption and sales before investing in inventory or warehousing.",
+
+    "required_features": [
+      "Artist storefronts",
+      "Product catalog",
+      "Shopping cart",
+      "Checkout",
+      "Revenue reporting",
+      "Artist dashboard",
+      "English/Japanese support",
+      "Basic tax calculation",
+      "Print-on-demand integration"
+    ],
+
+    "not_needed_initially": [
+      "Warehouse",
+      "Marketplace discovery engine",
+      "Mobile app",
+      "Complex recommendation systems",
+      "Convention support",
+      "Subscription memberships"
+    ]
+  },
+
+  "ideal_first_test": {
+    "artists": 3,
+    "products_per_artist": 3,
+    "territory": ["United States", "Canada", "Mexico"],
+    "languages": ["English", "Japanese"],
+    "success_metrics": {
+      "artist_retention": ">80%",
+      "fan_repeat_purchase_rate": ">15%",
+      "positive_margin": true,
+      "artist_referrals": true
+    }
+  },
+
+  "long_term_vision": {
+    "phase_1": "Storefront infrastructure",
+    "phase_2": "Multi-artist ecosystem",
+    "phase_3": "Official North American representation",
+    "phase_4": "Industry-standard international artist commerce platform"
+  }
+}
